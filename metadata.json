@@ -1,0 +1,6 @@
+
+{
+  "name": "Identify Browser Extension",
+  "description": "A sophisticated prediction market browser extension UI featuring context-aware market discovery, portfolio management, and seamless trading.",
+  "requestFramePermissions": []
+}
